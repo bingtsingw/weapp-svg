@@ -15,11 +15,11 @@
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
-    "@types/node": "26.6.2",
-    "@xstools-dev/cli-toolkit": "0.4.0",
+    "@types/node": "26.6.11",
+    "@xstools-dev/cli-toolkit": "0.5.0",
     "@xstools-dev/config-ts": "0.2.0",
     "typescript": "5.8.3",
-    "vite-plus": "0.3.3"
+    "vite-plus": "1.9.0"
   },
-  "packageManager": "pnpm@12.4.2"
+  "packageManager": "pnpm@12.23.0"
 }
